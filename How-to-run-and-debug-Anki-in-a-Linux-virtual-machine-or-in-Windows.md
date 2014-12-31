@@ -20,9 +20,12 @@ WARNING: In the Linux VM, use Eclipse for editing any text files under "shared".
 Eclipse (under either the host or guest) does not appear to suffer from this bug. (Not sure about nano, emacs, vim, etc.)
 
 The Linux VM can be used to...
+
 ...develop tweaks and addons for Anki. This is why Anki is NOT installed, although several packages it needs are. (See the Anki developer docs if you need to recreate this: )
   Rather, you should run Anki directly from source, which means that any tweaks you make will be reflected.
+
 ...test those tweaks/addons on Linux. In the case of FlashGrab, it helps to have a LIFT-producing app like FLEx. (Ideally, WeSay too, once a stable version can be pulled from the SIL repos.)
+
 ...test Fieldworks on Linux. (SIL repositories are already set up, and a version of FLEx installed.)
 
 
@@ -32,8 +35,8 @@ To run Anki from source...
 - Windows: run anki.bat
 - Linux: run ./runanki
 Here's how:
-  adminuser@adminuser-VirtualBox / $ cd media/sf_shared/flashcards/anki/
-  adminuser@adminuser-VirtualBox /media/sf_shared/flashcards/anki $ ./runanki
+    adminuser@adminuser-VirtualBox / $ cd media/sf_shared/flashcards/anki/
+    adminuser@adminuser-VirtualBox /media/sf_shared/flashcards/anki $ ./runanki
 - In Eclipse (either OS), open the runanki file, right-click in it (or set perspective to PyDev and use the Run menu), and choose Run (Ctrl+F11) or Debug (F11). 
 
 - In Eclipse debug mode... You'll want to first set a breakpoint somewhere in the *current* project. ( E.g. in the main anki project, you might set a breakpoint in aqt/main.py under aqt/setupAddons() or in addons.py under loadAddons(). ) Open runanki and choose Debug from the Run menu. If it can't find the Python interpreter, bump the correct one up (Window, Preferences, Pydev, Interpreters).
