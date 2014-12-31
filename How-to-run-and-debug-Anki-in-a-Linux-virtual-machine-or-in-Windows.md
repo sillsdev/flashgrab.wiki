@@ -16,7 +16,7 @@ For Linux, the simplest option is to use the dev/test VM created by Jonathan Coo
 WARNING: On Windows, use a text editor that can understand plain \n newlines as needed.
 
 WARNING: In the Linux VM, use Eclipse for editing any text files under "shared". Pluma seems to be suffering from a glib bug where Linux text editors that use a temp file (like Pluma) have trouble saving edits properly to Windows SMB shares (although Save As still works):
-  https://bugzilla.gnome.org/show_bug.cgi?id=656225
+[https://bugzilla.gnome.org/show_bug.cgi?id=656225](https://bugzilla.gnome.org/show_bug.cgi?id=656225)
 Eclipse (under either the host or guest) does not appear to suffer from this bug. (Not sure about nano, emacs, vim, etc.)
 
 The Linux VM can be used to...
@@ -35,34 +35,50 @@ To run Anki from source...
 - Windows: run anki.bat
 - Linux: run ./runanki
 Here's how:
-    adminuser@adminuser-VirtualBox / $ cd media/sf_shared/flashcards/anki/
-    adminuser@adminuser-VirtualBox /media/sf_shared/flashcards/anki $ ./runanki
+`adminuser@adminuser-VirtualBox / $ cd media/sf_shared/flashcards/anki/`
+`adminuser@adminuser-VirtualBox /media/sf_shared/flashcards/anki $ ./runanki`
 - In Eclipse (either OS), open the runanki file, right-click in it (or set perspective to PyDev and use the Run menu), and choose Run (Ctrl+F11) or Debug (F11). 
 
 - In Eclipse debug mode... You'll want to first set a breakpoint somewhere in the *current* project. ( E.g. in the main anki project, you might set a breakpoint in aqt/main.py under aqt/setupAddons() or in addons.py under loadAddons(). ) Open runanki and choose Debug from the Run menu. If it can't find the Python interpreter, bump the correct one up (Window, Preferences, Pydev, Interpreters).
 
-Prerequisites: you have to have Java 7 or 8 32-bit installed (JRE at least), Eclipse 32-bit, mplayer (e.g. install SMPlayer and add ";C:\Program Files (x86)\SMPlayer\mplayer" to PATH and reboot), and PyDev. And, of course, Python 2 (when installing it on Windows, I'd suggest ticking "add to PATH").
+Prerequisites: you have to have installed:
+- Java 7 or 8 32-bit (JRE at least)
+- Eclipse 32-bit
+- mplayer (e.g. install SMPlayer and add ";C:\Program Files (x86)\SMPlayer\mplayer" to PATH and reboot)
+- PyDev
+- And, of course, Python 2 (when installing it on Windows, I'd highly recommend ticking "add to PATH").
 
-Also, in lieu of actually installing Anki, run CopyFilesToAddons.bat (or .sh on Linux). Use this to copy changes into the addons folder after every edit, then restart Anki.
+Do NOT actually install Anki. Rather, run CopyFilesToAddons.bat (or .sh on Linux). Use this to copy changes into the addons folder after any code edit, then restart Anki.
 
 
 ## PROJECT INFO
 
-Our three projects (besides samples/tests) are:
+Our two projects (besides samples/tests) are:
 1. flashgrab (addon)
 2. flashgrid (addon)
-3. anki (directly runnable; also referenced by both addons)
+
+But to actually run/debug those under Anki, we need that project too. (Local edits to Anki won't directly propagate to our addon users but may be useful for experimenting.)
+3. anki (directly runnable; also referenced by both addons); 
   
 Eclipse Workspaces ('Solutions') and Projects:
 - A workspace in Eclipse is much like a solution in Visual Studio. Its info is stored as a hidden .metadata folder, such as:
+
   /media/sf_shared/flashcards/.metadata/
+
 One workspace can contain multiple projects, which you might want to add to one 'working set' for easy global find/replace.
+
   Recommended: as in the current VM, include both addon projects and the anki project (and probably any related sample/test projects) in one "flashcards" workspace.
+
 - If you ever have to recreate the workspace, you can delete the .metadata folder and import each project using File, Import, General, Existing...
+
 - Similarly, an Eclipse project's info is stored in a hidden .settings folder, but it additionally includes a hidden project file and, for PyDev projects, a hidden pydevproject file.
+
   /media/sf_shared/flashcards/FlashGrab/.settings/
+
   /media/sf_shared/flashcards/FlashGrab/.project
+
   /media/sf_shared/flashcards/FlashGrab/.pydevproject
+
 - To recreate a PyDev project, you can delete those and do File, New, Project, PyDev, PyDev. When choosing the Python interpreter, I'd choose "Python 2" as that should pick up the latest 2.x. Remember to recreate any cross-project references.
 
 
