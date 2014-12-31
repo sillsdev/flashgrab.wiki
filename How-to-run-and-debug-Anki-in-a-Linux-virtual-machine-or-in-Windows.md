@@ -7,7 +7,9 @@ For Linux, the simplest option is to use the dev/test VM created by Jonathan Coo
 - Guest OS: Linux Mint 16 Mate 64-bit (basically Ubuntu 13.10)
 - Host OS (shouldn't matter): Win7 Home Premium SP1 64-bit s
 - Host MUST provide a folder mapped as "shared", which will show up in the VM as /media/sf_shared
+
   Recommended: keep that "shared" folder right next to the VM's .VDI file on the host machine
+
   Recommended: keep any source code repositories under "shared", so both OSes can access them. (E.g. you can do all your commit/pull/push actions from SourceTree on the Windows host.)
 - Quick Start for debugging (in Eclipse): put a breakpoint in addons.py under loadAddons() and then launch runanki.py in Debug mode.
 
