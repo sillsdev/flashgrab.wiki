@@ -1,6 +1,6 @@
 Info on how to run and develop Anki, either on Linux or Windows.
 
-# HOW THE LINUX VM CAN BE SET UP
+## HOW THE LINUX VM CAN BE SET UP
 
 For Linux, the simplest option is to use the dev/test VM created by Jonathan Coombs (SIL) in 2014.
 - VM: created in Oracle VirtualBox (now using version 4.3.20 r96997
@@ -24,7 +24,7 @@ The Linux VM can be used to...
 ...test Fieldworks on Linux. (SIL repositories are already set up, and a version of FLEx installed.)
 
 
-# RUNNING ANKI ON A DEV MACHINE (I.E. NON-INSTALLED)
+## RUNNING ANKI ON A DEV MACHINE (I.E. NON-INSTALLED)
 
 To run Anki from source...
 - Windows: run anki.bat
@@ -41,7 +41,7 @@ Prerequisites: you have to have Java 7 or 8 32-bit installed (JRE at least), Ecl
 Also, in lieu of actually installing Anki, run CopyFilesToAddons.bat (or .sh on Linux). Use this to copy changes into the addons folder after every edit, then restart Anki.
 
 
-# PROJECT INFO
+## PROJECT INFO
 
 Our three projects (besides samples/tests) are:
 1. flashgrab (addon)
@@ -61,7 +61,7 @@ One workspace can contain multiple projects, which you might want to add to one 
 - To recreate a PyDev project, you can delete those and do File, New, Project, PyDev, PyDev. When choosing the Python interpreter, I'd choose "Python 2" as that should pick up the latest 2.x. Remember to recreate any cross-project references.
 
 
-# A COMPLETE DEV/TEST ENVIRONMENT
+## A COMPLETE DEV/TEST ENVIRONMENT
 
 For more info on how/why the Linux VM was set up, see the anki/README and anki/README.development files, which can also be found here:
   https://github.com/dae/anki
