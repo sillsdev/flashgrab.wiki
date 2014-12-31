@@ -99,6 +99,7 @@ For this one-off approach, it's best to append this to your PATH under Control P
   `cd ../anki`
   `tools/build_ui.sh`
 But first you need to change one line in the .sh file to this (or your equivalent):
+
   `C:\\Python27\\python.exe C:\\Python27\\Lib\\site-packages\\PyQt4\\uic\\pyuic.py $i -o $py`
 
   (doing PATH tweaks to avoid changing this one lines seems to not be easy)
