@@ -1,4 +1,4 @@
-Info on how to run and develop Anki, either on Linux or Windows.
+Info on how to run and develop Anki and Anki addons, either on Linux or Windows.
 
 ## HOW THE LINUX VM CAN BE SET UP
 
