@@ -16,7 +16,7 @@ For Linux, the simplest option is to use the dev/test VM created by Jonathan Coo
 WARNING: On Windows, use a text editor that can understand plain \n newlines as needed.
 
 WARNING: In the Linux VM, use Eclipse for editing any text files under "shared". Pluma seems to be suffering from a glib bug where Linux text editors that use a temp file (like Pluma) have trouble saving edits properly to Windows SMB shares (although Save As still works):
-[https://bugzilla.gnome.org/show_bug.cgi?id=656225](https://bugzilla.gnome.org/show_bug.cgi?id=656225)
+  https://bugzilla.gnome.org/show_bug.cgi?id=656225 .
 Eclipse (under either the host or guest) does not appear to suffer from this bug. (Not sure about nano, emacs, vim, etc.)
 
 The Linux VM can be used to...
@@ -42,11 +42,11 @@ Here's how:
 - In Eclipse debug mode... You'll want to first set a breakpoint somewhere in the *current* project. ( E.g. in the main anki project, you might set a breakpoint in aqt/main.py under aqt/setupAddons() or in addons.py under loadAddons(). ) Open runanki and choose Debug from the Run menu. If it can't find the Python interpreter, bump the correct one up (Window, Preferences, Pydev, Interpreters).
 
 Prerequisites: you have to have installed:
+- Python 2 (when installing it on Windows, I'd highly recommend ticking "add to PATH").
 - Java 7 or 8 32-bit (JRE at least)
-- Eclipse 32-bit
-- mplayer (e.g. install SMPlayer and add ";C:\Program Files (x86)\SMPlayer\mplayer" to PATH and reboot)
+- Eclipse 32-bit (I installed the Java EE version of Luna 4.4.1)
 - PyDev
-- And, of course, Python 2 (when installing it on Windows, I'd highly recommend ticking "add to PATH").
+- mplayer (e.g. install SMPlayer and add ";C:\Program Files (x86)\SMPlayer\mplayer" to PATH and reboot); Anki will run fine without this--until a flashcard tries to play audio.
 
 Do NOT actually install Anki. Rather, run CopyFilesToAddons.bat (or .sh on Linux). Use this to copy changes into the addons folder after any code edit, then restart Anki.
 
@@ -92,12 +92,13 @@ Basically, it seemed easiest to imitate his Linux dev machine and share that as 
 
 In Windows, building the UI (e.g. when experimenting with the Anki UI and Qt Designer) is trickier. 
 - Individual UI files can be built like this from an ordinary command prompt (creating.py files from Qt's .ui files).
-  C:\Python27\Lib\site-packages\PyQt4\uic\pyuic.py ui_imagedialog.ui > ui_imagedialog.py
+  C:\Python27\Lib\site-packages\PyQt4\uic\pyuic.py ui_imagedialog.ui > ui_imagedialog.py .
 For this one-off approach, it's best to append this to your PATH under Control Panel, System, Advance, Environment Variables, System:
 ;C:\Python27\Lib\site-packages\PyQt4\uic
 - OR, to build the whole Anki app for real, open a Git bash console (e.g. from SourceTree) and do this:
-  cd ../anki
-  tools/build_ui.sh
+  `cd ../anki`
+  `tools/build_ui.sh`
 But first you need to change one line in the .sh file to this (or your equivalent):
-  C:\\Python27\\python.exe C:\\Python27\\Lib\\site-packages\\PyQt4\\uic\\pyuic.py $i -o $py
-  (doing path tweaks for this seems 
+  `C:\\Python27\\python.exe C:\\Python27\\Lib\\site-packages\\PyQt4\\uic\\pyuic.py $i -o $py`
+
+  (doing PATH tweaks to avoid changing this one lines seems to not be easy)
