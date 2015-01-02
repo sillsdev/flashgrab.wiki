@@ -103,3 +103,5 @@ But first you need to change one line in the .sh file to this (or your equivalen
   `C:\\Python27\\python.exe C:\\Python27\\Lib\\site-packages\\PyQt4\\uic\\pyuic.py $i -o $py`
 
   (doing PATH tweaks to avoid changing this one lines seems to not be easy)
+
+.
