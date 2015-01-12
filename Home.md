@@ -8,3 +8,9 @@ https://ankiweb.net/shared/info/915685712
 That page also provides tips and video links.
 
 Open source is freely available under the same license as Anki. Created by Jonathan Coombs (SIL International 2014).
+
+FlashGrid, a related project:
+
+* https://github.com/sillsdev/flashgrid/wiki
+
+* https://ankiweb.net/shared/info/1696860493
