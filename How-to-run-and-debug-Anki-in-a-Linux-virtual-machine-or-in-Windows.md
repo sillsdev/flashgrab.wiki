@@ -57,7 +57,7 @@ Our two projects (besides samples/tests) are:
 1. flashgrab (addon)
 2. flashgrid (addon)
 
-But to actually run/debug those under Anki, we need that project too. (Local edits to Anki won't directly propagate to our addon users but may be useful for experimenting.)
+But to actually run/debug those under Anki, we need that project too. (Local edits to Anki won't directly propagate to our addon users but do seem necessary for developing/experimenting, especially on Windows.)
 3. anki (directly runnable; also referenced by both addons); 
   
 Eclipse Workspaces ('Solutions') and Projects:
@@ -104,4 +104,8 @@ But first you need to change one line in the .sh file to this (or your equivalen
 
   (doing PATH tweaks to avoid changing this one lines seems to not be easy)
 
-.
+WARNING: Each time you switch between *developing in Eclipse* on the Linux guest and on the Windows host, you may need to tell the Eclipse PyDev project which Python interpreter to use. E.g. if I've been developing in Eclipse on Windows and switch to Eclipse on Linux, I'll see this under Windows, Preferences, PyDev, Interpreters, and will need to move the second one up:
+
+* C:\Python27\python.exe
+
+* /usr/bin/python2
