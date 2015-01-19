@@ -7,6 +7,7 @@ For Linux, the simplest option is to use the dev/test VM created by Jonathan Coo
 - Guest OS: Linux Mint 16 Mate 64-bit (basically Ubuntu 13.10)
 - Host OS (shouldn't matter): Win7 Home Premium SP1 64-bit s
 - Host MUST provide a folder mapped as "shared", which will show up in the VM as /media/sf_shared
+- If you have trouble booting the VM, try removing or correcting shared folders pointing to nonexistent targets, or temporarily disabling non-essentials like audio/networking.
 
   Recommended: keep that "shared" folder right next to the VM's .VDI file on the host machine
 
