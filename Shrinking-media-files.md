@@ -22,7 +22,7 @@ If you are not using FlashGrab, you should perform the resizing directly on the 
 
 ### Resizing images using IrfanView
 
-[[IrfanView|]] is free and full of features, and even with its bundle of addons, it's not a big download. It can process multiple images at once--this is mainly useful for shrinking or standardizing the sizes of images.
+[[IrfanView|http://www.irfanview.com/]] is free and full of features, and even with its bundle of addons, it's not a big download. It can process multiple images at once--this is mainly useful for shrinking or standardizing the sizes of images.
 
 * In IrfanView, choose File, Batch Conversion...
 
@@ -39,4 +39,7 @@ If you are not using FlashGrab, you should perform the resizing directly on the 
 * Click `Start Batch`.
 
 * Go to the target folder in Windows Explorer, do a Refresh (F5), and verify that the output files are small enough and look ok. Do some spot-checking in Anki as well, by drilling a bit with those cards.
+
+
+### Resizing images using IrfanView
 
