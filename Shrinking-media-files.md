@@ -8,6 +8,8 @@ The originals of photos and audiorecordings are often huge files. Usually, you'l
 
   If the images are just for use in flashcards, it may be sufficient to save photos using JPG at 75% quality, and with the longer dimension (width or height) to 240px. It partly depends on whether the image is ever intended to be shown full-screen.
 
+  If you really want the best bang-for-the-byte, you might try using a tracing tool to convert your photos into line drawings. (See tools such as XnConvert, potrace, InkScape, etc.) If you convert a JPG photo to an SVG line drawing, you can either use it as is (SVG scales to any resolution) or save it to PNG (more portable, and no change to filename, but you must choose a DPI/resolution).
+
 * Video: MP4 is a well-supported format. Sizes on disk can get very big, very fast, so you may need to be cutthroat on size/quality. The shared ASL deck uses a width of 172px and usually a height of 128px. Be sure to verify up front that Anki (actually, MPlayer) can play your selected video file format. Note that there is no special link format for videos; instead you create an audio link. Example: `[sound:jump.mp4]`
 
 ### Backing up
