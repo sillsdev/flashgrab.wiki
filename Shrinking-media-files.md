@@ -34,12 +34,19 @@ If you are not using FlashGrab, you should perform the resizing directly on the 
 
 * Select the files to be processed, pressing Add (or Add All) to have the batch process edit them. You can use Shift or Ctrl to select a group of files, but remember to still click the Add button afterwards. It's often helpful to switch the file view to `View / Details` mode and make sure it's sorted properly.
 
-* Set Options
+* Open the Advanced Options dialog and tick Resize. 
+
+** test
+
+** test
 
 * Click `Start Batch`.
 
 * Go to the target folder in Windows Explorer, do a Refresh (F5), and verify that the output files are small enough and look ok. Do some spot-checking in Anki as well, by drilling a bit with those cards.
 
 
-### Resizing images using IrfanView
+### Resizing audio files using Audacity
+
+Audio files can likewise be resized en masse using a program such as [[Audacity|http://audacity.sourceforge.net/]] (or [[Audacity Portable|http://portableapps.com/apps/music_video/audacity_portable]].
+
 
