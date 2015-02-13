@@ -34,11 +34,7 @@ If you are not using FlashGrab, you should perform the resizing directly on the 
 
 * Select the files to be processed, pressing Add (or Add All) to have the batch process edit them. You can use Shift or Ctrl to select a group of files, but remember to still click the Add button afterwards. It's often helpful to switch the file view to `View / Details` mode and make sure it's sorted properly.
 
-* Open the Advanced Options dialog and tick Resize. 
-
-** test
-
-** test
+* Open the Advanced Options dialog and tick Resize. Choose to `Set long side` to a small size (240px is pretty good for laptops). For JPG, also set the regular options to be somewhat compressed.
 
 * Click `Start Batch`.
 
