@@ -1,10 +1,14 @@
 The originals of photos and audiorecordings are often huge files. Usually, you'll want to shrink down any copies that Anki and other software will use, after backing up the originals. If you have very many media files, batch-editing software is the most efficient way to do the shrinking. The best file formats are:
 
-* Audio: MP3 at fairly low quality (e.g. `Constant Bit Rate, 64 kbps, Joint Stereo`). WAV files aren't good because they are uncompressed--they must be far bulkier to achieve comparable quality.
+* Audio: MP3 at fairly low quality (e.g. `Constant Bit Rate, 64 kbps, Joint Stereo`) is the most portable choice. OGG is a better format (and non-proprietary) but currently isn't quite as widely supported (works fine in Anki/Mplayer). WAV files aren't good because they are uncompressed--they must be far bulkier to achieve comparable quality.
 
-* Images: PNG's lossless compression works best for images with solid colors (clip art, line drawings, logos, etc.), while JPG is usually better for photos. (But JPG loses quality each time you save it.) If the images are just for use in flashcards, it may be sufficient to set quality to 75%, and the longer dimension (width or height) to 240px.
+  Note: To many people's ears, CD quality falls somewhere around MP3 160 kbps VBR (Variable Bit Rate), which is comparable to OGG at 128 kpbs.
 
-* Video: MP4 is a well-supported format. Sizes on disk can get very big, very fast, so you may need to be cutthroat on size/quality. The ASL deck uses a width of 172px and usually a height of 128px. Be sure to verify that Anki (actually, MPlayer) can play your video files. Note that there is no special link format for videos; instead you create an audio link. Example: `[sound:jump.mp4]`
+* Images: PNG's lossless compression works best for images with solid colors (clip art, line drawings, logos, etc.); PNG is much like a zipped BMP--always looks just as good and is smaller. JPG usually gives better compression for photos, but JPG loses quality each time you save it. 
+
+  If the images are just for use in flashcards, it may be sufficient to save photos using JPG at 75% quality, and with the longer dimension (width or height) to 240px. It partly depends on whether the image is ever intended to be shown full-screen.
+
+* Video: MP4 is a well-supported format. Sizes on disk can get very big, very fast, so you may need to be cutthroat on size/quality. The shared ASL deck uses a width of 172px and usually a height of 128px. Be sure to verify up front that Anki (actually, MPlayer) can play your selected video file format. Note that there is no special link format for videos; instead you create an audio link. Example: `[sound:jump.mp4]`
 
 ### Backing up
 
