@@ -73,15 +73,18 @@ In Audacity, go to `File, Edit Chains` to set up a conversion process, and then 
 For an actual chaining example, see [[http://www.howtogeek.com/57571/how-to-quickly-edit-multiple-files-in-audacity/]] .
 
 
-### Resizing video files using Handbrake
+### Resizing video files
 
-Handbrake is a popular free program for converting video files. There are various tutorials on the web:
+Handbrake is a popular free program for converting video files. There are various tutorials (and alternatives) on the web:
 
-* various alternatives:
+* Alternatives:
+
   [[https://www.google.com/webhp?q=best+batch+convert+video]]
+
+  [[http://lifehacker.com/five-best-video-converters-1191180767]]
+
   [[http://www.digitaltrends.com/computing/best-free-video-converters/]]
 
 * [[http://www.howtogeek.com/199993/converting-videos-by-the-batch-with-handbrake/]]
 
 * A more streamlined version (probably): [[http://www.macworld.com/article/2049117/handbrakebatch-review-easy-does-it-batch-video-conversion.html]]
-
