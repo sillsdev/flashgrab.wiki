@@ -1,7 +1,12 @@
-The originals of photos and audiorecordings are often huge files. Usually, you'll want to shrink Anki's copies down to manageable sizes, after backing up the originals. If you have very many of them, batch-editing software is the most efficient way to do the shrinking.
+The originals of photos and audiorecordings are often huge files. Usually, you'll want to shrink down any copies that Anki and other software will use, after backing up the originals. If you have very many media files, batch-editing software is the most efficient way to do the shrinking. The best file formats are:
+
+* Audio: MP3 at fairly low quality (e.g. `Constant Bit Rate, 64 kbps, Joint Stereo`). WAV files aren't good because they are uncompressed--they must be far bulkier to achieve comparable quality.
+
+* Images: PNG's lossless compression works best for images with solid colors (clip art, line drawings, logos, etc.), while JPG is usually better for photos. (But JPG loses quality each time you save it.) If the images are just for use in flashcards, it may be sufficient to set quality to 75%, and the longer dimension (width or height) to 240px.
+
+* Video: MP4 is a well-supported format. Sizes on disk can get very big, very fast, so you may need to be cutthroat on size/quality. The ASL deck uses a width of 172px and usually a height of 128px. Be sure to verify that Anki (actually, MPlayer) can play your video files. Note that there is no special link format for videos; instead you create an audio link. Example: `[sound:jump.mp4]`
 
 ### Backing up
-
 
 Back up your `collection.media` folder first. This is especially important if you've directly created any media files while editing in Anki, as those may be your only copies.
 
@@ -30,7 +35,7 @@ If you are not using FlashGrab, you should perform the resizing directly on the 
 
 * Choose a target location. If you've made a backup of `collection.media`, it's simplest to click the "Use Current" button and just overwrite the existing files in situ.
 
-* Set the `Output format` to the same file type as the original (typically JPG for photos, PNG otherwise). The reason for not changing the file type is because it would change the file name. NOTE: Irfanview can do type conversions too, all in one swoop, but these are best done **before** ever bringing the files into Anki.
+* Set the `Output format` to the same file type as the original (typically PNG, or JPG for photos). The reason for not changing the file type is because it would change the file name. NOTE: Irfanview can do type conversions too, all in one swoop, but these are best done **before** ever bringing the files into Anki.
 
 * Select the files to be processed, pressing Add (or Add All) to have the batch process edit them. You can use Shift or Ctrl to select a group of files, but remember to still click the Add button afterwards. It's often helpful to switch the file view to `View / Details` mode and make sure it's sorted properly.
 
@@ -51,7 +56,7 @@ In Audacity, go to `File, Edit Chains` to set up a conversion process, and then 
 
 1. Run Audacity, press the Record button (red circle), then Stop (yellow square). Or, use the `Generate, Silence` option.
 
-1. Now that you have some audio, go to `File, Export`, set the file type to MP3, then click `Options` to choose some fairly low-quality settings, such as `Constant, 64 kbps, Joint Stereo`. 
+1. Now that you have some audio, go to `File, Export`, set the file type to MP3, then click `Options` to choose some fairly low-quality settings, such as `Constant Bit Rate, 64 kbps, Joint Stereo`. 
 
 1. Cancel the export, or test it on your current file. Either way, your MP3 export settings will be remembered.
 
@@ -66,3 +71,12 @@ In Audacity, go to `File, Edit Chains` to set up a conversion process, and then 
 1. If using FlashGrab, your weren't working directly on the `collection.media` folder, so you still need to sync these latest files over to Anki. (FLEx users, you may need to export to LIFT first, but only if you did not configure FlashGrab to pull directly from your FLEx project's LinkedFiles folder.)
 
 For an actual chaining example, see [[http://www.howtogeek.com/57571/how-to-quickly-edit-multiple-files-in-audacity/]] .
+
+
+### Resizing video files using Handbrake
+
+Handbrake is a popular free program for converting video files. There are various tutorials on the web:
+
+* [[http://www.howtogeek.com/199993/converting-videos-by-the-batch-with-handbrake/]]
+
+
