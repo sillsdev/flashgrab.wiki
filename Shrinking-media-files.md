@@ -77,6 +77,11 @@ For an actual chaining example, see [[http://www.howtogeek.com/57571/how-to-quic
 
 Handbrake is a popular free program for converting video files. There are various tutorials on the web:
 
+* various alternatives:
+  [[https://www.google.com/webhp?q=best+batch+convert+video]]
+  [[http://www.digitaltrends.com/computing/best-free-video-converters/]]
+
 * [[http://www.howtogeek.com/199993/converting-videos-by-the-batch-with-handbrake/]]
 
+* A more streamlined version (probably): [[http://www.macworld.com/article/2049117/handbrakebatch-review-easy-does-it-batch-video-conversion.html]]
 
