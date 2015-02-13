@@ -63,6 +63,6 @@ In Audacity, go to `File, Edit Chains` to set up a conversion process, and then 
 
 1. Verify that the file sizes and sound quality are acceptable. If not, change the settings and run the export again. Once satisfied, cut and paste the files back up one level, *overwriting* the original files. (Again, we are assuming you made a backup.)
 
-1. If using FlashGrab, sync these latest versions over to Anki. (FLEx users may need to export to LIFT first, but only if they did not configure FlashGrab to pull directly from their FLEx project's LinkedFiles folder.)
+1. If using FlashGrab, your weren't working directly on the `collection.media` folder, so you still need to sync these latest files over to Anki. (FLEx users, you may need to export to LIFT first, but only if you did not configure FlashGrab to pull directly from your FLEx project's LinkedFiles folder.)
 
 For an actual chaining example, see [[http://www.howtogeek.com/57571/how-to-quickly-edit-multiple-files-in-audacity/]] .
