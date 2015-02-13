@@ -14,7 +14,7 @@ Back up your `collection.media` folder first. This is especially important if yo
 
 Anki requires that all media files be in your `collection.media` folder. They must all be crammed together, and not in subfolders, so any images pulled in by FlashGrab will be given names starting with the deck name, e.g. `lift-dictionary_house.jpg`. This is also a good practice for any media files you add to Anki. Sorting by filename makes it much easier to edit or delete related media files.
 
-In its internal database, Anki just stores the names of the files, surrounded by the special formatting that indicates a link to an image or audio file. So, **it is quite safe and proper to modify those media files directly, provided you don't change the file names**.
+In its internal database, Anki just stores the names of the files, surrounded by the special formatting that indicates a link to an image or audio file. So, **it is quite safe and proper to modify those media files directly, provided you don't change the file names**. (Shrinking a large JPG to a small one is simple, whereas shrinking a BMP by converting it to PNG or JPG involves a name change--and thus an update to Anki's link to the file.)
 
 If you are using FlashGrab to 'pull' you data from elsewhere, you should perform the resizing on the originals (e.g. `house.jpg` in a WeSay or FLEx project) and then do a fresh sync to pull the newly-shrunk files into Anki.
 
@@ -45,4 +45,24 @@ If you are not using FlashGrab, you should perform the resizing directly on the 
 
 Audio files can likewise be resized en masse using a program such as [[Audacity|http://audacity.sourceforge.net/]] (or [[Audacity Portable|http://portableapps.com/apps/music_video/audacity_portable]].
 
+As mentioned above, shrinking an MP3 to a smaller MP3 is simple. Shrinking a WAV into an MP3 involves a change to the filename--and thus a need to update Anki's link to it. Again, this is why it's best to shrink the media files (or to at least pick a shrinkable format) before bringing the files into Anki (or into WeSay/FLEx, for that matter).
 
+In Audacity, go to `File, Edit Chains` to set up a conversion process, and then use `File, Apply Chain, Apply to Files` to run the process on a batch of audio files. Here, our 'chain' will consist of a single operation--an Export to MP3.
+
+1. Run Audacity, press the Record button (red circle), then Stop (yellow square). Or, use the `Generate, Silence` option.
+
+1. Now that you have some audio, go to `File, Export`, set the file type to MP3, then click `Options` to choose some fairly low-quality settings, such as `Constant, 64 kbps, Joint Stereo`. 
+
+1. Cancel the export, or test it on your current file. Either way, your MP3 export settings will be remembered.
+
+1. Close the project (no need to save it), or save the project.
+
+1. Under `File, Edit Chains`, verify that you have a chain you like that includes the ExportMp3 command. To create one: (a) click Add and choose a name such as "Export as MP3", (b) click Insert and double-click on the ExportMp3 command, (c) click Ok twice to save the chain.
+
+1. Choose `File, Apply Chain`, select your chain, click `Apply to Files`, and browse to your files. For example, you'd either browse to the location FlashGrab pulls media files from, or else to `%userprofile%\Documents\Anki\User 1\collection.media`. (You can copy/paste that path.) Select all the files you wish to shrink, then click Open. WARNING: A `cleaned` subfolder will be used or created, and any existing files with matching names will be silently overwritten.
+
+1. Verify that the file sizes and sound quality are acceptable. If not, change the settings and run the export again. Once satisfied, cut and paste the files back up one level, *overwriting* the original files. (Again, we are assuming you made a backup.)
+
+1. If using FlashGrab, sync these latest versions over to Anki. (FLEx users may need to export to LIFT first, but only if they did not configure FlashGrab to pull directly from their FLEx project's LinkedFiles folder.)
+
+For an actual chaining example, see [[http://www.howtogeek.com/57571/how-to-quickly-edit-multiple-files-in-audacity/]] .
