@@ -112,8 +112,4 @@ But first you need to change one line in the .sh file to this (or your equivalen
 
   (doing PATH tweaks to avoid changing this one lines seems to not be easy)
 
-WARNING: Each time you switch between *developing in Eclipse* on the Linux guest and on the Windows host, you may need to tell the Eclipse PyDev project which Python interpreter to use. E.g. if I've been developing in Eclipse on Windows and switch to Eclipse on Linux, I'll see this under Windows, Preferences, PyDev, Interpreters, and will need to move the second one up:
-
-* C:\Python27\python.exe
-
-* /usr/bin/python2
+WARNING: Each time you switch between *developing in Eclipse* on the Linux guest and on the Windows host, you may need to tell the Eclipse PyDev project which Python interpreter to use. E.g. if I've been developing in Eclipse on Windows and switch to Eclipse on Linux, I'll see `C:\Python27\python.exe` and `/usr/bin/python2` under `Windows, Preferences, PyDev, Interpreters` and will need to move the second one up.
