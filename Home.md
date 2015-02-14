@@ -14,3 +14,6 @@ FlashGrid, a related project:
 * https://github.com/sillsdev/flashgrid/wiki
 
 * https://ankiweb.net/shared/info/1696860493
+
+**Contact us**: flashgrid_intl plus... @
+and sil.org
