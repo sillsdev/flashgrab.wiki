@@ -1,6 +1,23 @@
 Technical info on how to run and develop Anki and Anki addons, either on Linux or Windows.
 
+## OVERVIEW
+
+Pull the Anki repo from github, and also repos for any add-ons you may be working on. You'll want to run Anki from source in order to be able to debug your add-on code as it runs. A full dev setup will also allow you to build PyQt UI components easily and even tweak Anki's code/UI.
+
+WARNING: Anki expects addons to be located in %userprofile%/Anki/addons. Those .py files are the ones that will be loaded, and thus the ones you'll see in Eclipse when debugging. If you put the add-on's Git repo somewhere else, be careful to edit the source files rather than the ones the debugger is showing. Or, you may actually want to do a backwards 'build' script (BAT file), copying your latest edits from addons over to the repo rather than vice versa.
+
+Most non-UI development is easy enough to set up on Windows (see below), if you don't mind hard-coding a couple of edits to your copy of Anki.
+
 ## HOW THE LINUX VM CAN BE SET UP
+
+The Linux VM can be used to...
+
+...develop tweaks and addons for Anki. This is why Anki is NOT installed, although several packages it needs are. (See the Anki developer docs if you need to recreate this: )
+  Rather, you should run Anki directly from source, which means that any tweaks you make will be reflected.
+
+...test those tweaks/addons on Linux. In the case of FlashGrab, it helps to have a LIFT-producing app like FLEx. (Ideally, WeSay too, once a stable version can be pulled from the SIL repos.)
+
+...test Fieldworks on Linux. (SIL repositories are already set up, and a version of FLEx installed.)
 
 For Linux, the simplest option is to use the dev/test VM created by Jonathan Coombs (SIL) in 2014.
 - VM: created in Oracle VirtualBox (now using version 4.3.20 r96997
@@ -14,21 +31,11 @@ For Linux, the simplest option is to use the dev/test VM created by Jonathan Coo
   Recommended: keep any source code repositories under "shared", so both OSes can access them. (E.g. you can do all your commit/pull/push actions from SourceTree on the Windows host.)
 - Quick Start for debugging (in Eclipse): put a breakpoint in addons.py under loadAddons() and then launch runanki.py in Debug mode.
 
-WARNING: On Windows, use a text editor that can understand plain \n newlines as needed.
+  WARNING: On Windows, use a text editor that can understand plain \n newlines as needed.
 
-WARNING: In the Linux VM, use Eclipse for editing any text files under "shared". Pluma seems to be suffering from a glib bug where Linux text editors that use a temp file (like Pluma) have trouble saving edits properly to Windows SMB shares (although Save As still works):
+  WARNING: In the Linux VM, use Eclipse for editing any text files under "shared". Pluma seems to be suffering from a glib bug where Linux text editors that use a temp file (like Pluma) have trouble saving edits properly to Windows SMB shares (although Save As still works):
   https://bugzilla.gnome.org/show_bug.cgi?id=656225 .
 Eclipse (under either the host or guest) does not appear to suffer from this bug. (Not sure about nano, emacs, vim, etc.)
-
-The Linux VM can be used to...
-
-...develop tweaks and addons for Anki. This is why Anki is NOT installed, although several packages it needs are. (See the Anki developer docs if you need to recreate this: )
-  Rather, you should run Anki directly from source, which means that any tweaks you make will be reflected.
-
-...test those tweaks/addons on Linux. In the case of FlashGrab, it helps to have a LIFT-producing app like FLEx. (Ideally, WeSay too, once a stable version can be pulled from the SIL repos.)
-
-...test Fieldworks on Linux. (SIL repositories are already set up, and a version of FLEx installed.)
-
 
 ## RUNNING ANKI ON A DEV MACHINE (I.E. NON-INSTALLED)
 
