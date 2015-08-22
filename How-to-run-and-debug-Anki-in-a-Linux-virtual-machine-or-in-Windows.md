@@ -21,7 +21,7 @@ The Linux VM can be used to...
 
 ...test Fieldworks on Linux. (SIL repositories are already set up, and a version of FLEx installed.)
 
-For Linux, the simplest option is to use the dev/test VM created by Jonathan Coombs (SIL) in 2014.
+For Linux, the simplest option is to use the dev/test VM that I (Jonathan Coombs, SIL) created in 2014.
 - VM: created in Oracle VirtualBox (now using version 4.3.20 r96997
 - Guest OS: Linux Mint 16 Mate 64-bit (basically Ubuntu 13.10)
 - Host OS (shouldn't matter): Win7 Home Premium SP1 64-bit s
@@ -63,15 +63,19 @@ Do NOT actually install Anki. Rather, run CopyFilesToAddons.bat (or .sh on Linux
 
 ## PROJECT INFO
 
-Our two projects (besides samples/tests) are:
-1. flashgrab (addon)
-2. flashgrid (addon)
+Our projects (besides samples/tests) are:
 
-But to actually run/debug those under Anki, we need that project too. (Local edits to Anki won't directly propagate to our addon users but do seem necessary for developing/experimenting, especially on Windows.)
-3. anki (directly runnable; also referenced by both addons); 
+* flashgrab (addon)
+* flashgrid (addon)
+* flashfork (addon)
+
+But to actually run/debug those under Anki, we need the anki project too. (Making local edits to this project won't propagate to our users unless the Anki devs accept a pull request from us, but they are very helpful--pretty much necessary on Windows--to do developing/experimenting.)
+
+* anki (directly runnable; also referenced by our addons); 
   
 Eclipse Workspaces ('Solutions') and Projects:
-- A workspace in Eclipse is much like a solution in Visual Studio. Its info is stored as a hidden .metadata folder, such as:
+
+A workspace in Eclipse is much like a solution in Visual Studio. Its info is stored as a hidden .metadata folder, such as:
 
   /media/sf_shared/flashcards/.metadata/
 
@@ -79,9 +83,9 @@ One workspace can contain multiple projects, which you might want to add to one 
 
   Recommended: as in the current VM, include both addon projects and the anki project (and probably any related sample/test projects) in one "flashcards" workspace.
 
-- If you ever have to recreate the workspace, you can delete the .metadata folder and import each project using File, Import, General, Existing...
+If you ever have to recreate the workspace, you can delete the .metadata folder and import each project using File, Import, General, Existing...
 
-- Similarly, an Eclipse project's info is stored in a hidden .settings folder, but it additionally includes a hidden project file and, for PyDev projects, a hidden pydevproject file.
+Similarly, an Eclipse project's info is stored in a hidden .settings folder, but it additionally includes a hidden project file and, for PyDev projects, a hidden pydevproject file.
 
   /media/sf_shared/flashcards/FlashGrab/.settings/
 
@@ -89,7 +93,7 @@ One workspace can contain multiple projects, which you might want to add to one 
 
   /media/sf_shared/flashcards/FlashGrab/.pydevproject
 
-- To recreate a PyDev project, you can delete those and do File, New, Project, PyDev, PyDev. When choosing the Python interpreter, I'd choose "Python 2" as that should pick up the latest 2.x. Remember to recreate any cross-project references.
+To recreate a PyDev project, you can delete those and do File, New, Project, PyDev, PyDev. When choosing the Python interpreter, I'd choose "Python 2" as that should pick up the latest 2.x. Remember to recreate any cross-project references.
 
 
 ## A COMPLETE DEV/TEST ENVIRONMENT
@@ -112,6 +116,6 @@ But first you need to change one line in the .sh file to this (or your equivalen
 
   `C:\\Python27\\python.exe C:\\Python27\\Lib\\site-packages\\PyQt4\\uic\\pyuic.py $i -o $py`
 
-  (doing PATH tweaks to avoid changing this one lines seems to not be easy)
+  (doing PATH tweaks to avoid changing this one line seems to not be easy)
 
 WARNING: Each time you switch between *developing in Eclipse* on the Linux guest and on the Windows host, you may need to tell the Eclipse PyDev project which Python interpreter to use. E.g. if I've been developing in Eclipse on Windows and switch to Eclipse on Linux, I'll see `C:\Python27\python.exe` and `/usr/bin/python2` under `Windows, Preferences, PyDev, Interpreters` and will need to move the second one up.
