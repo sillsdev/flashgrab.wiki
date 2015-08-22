@@ -4,7 +4,9 @@ Technical info on how to run and develop Anki and Anki addons, either on Linux o
 
 Pull the Anki repo from github, and also repos for any add-ons you may be working on. You'll want to run Anki from source in order to be able to debug your add-on code as it runs. A full dev setup will also allow you to build PyQt UI components easily and even tweak Anki's code/UI.
 
-WARNING: Anki expects addons to be located in %userprofile%/Anki/addons. Those .py files are the ones that will be loaded, and thus the ones you'll see in Eclipse when debugging. If you put the add-on's Git repo somewhere else, be careful to edit the source files rather than the ones the debugger is showing. Or, you may actually want to do a backwards 'build' script (BAT file), copying your latest edits from addons over to the repo rather than vice versa.
+WARNING: Anki does not delete old files when deploying new versions of addons. Avoid renaming files frivolously, especially ones that it will try to automatically load, like flashgr.py (FlashGrid) and syncx.py (FlashGrab).
+
+WARNING: Anki expects addons to be located in %userprofile%/Anki/addons. Those .py files are the ones that will be loaded, and thus the ones you'll see in Eclipse when debugging. If you put the add-on's Git repo somewhere else, be careful to edit the source files rather than the ones the debugger is showing, and then build. Or, you may actually want to set up a backwards 'build' script (BAT file), copying your latest edits from addons over to the repo rather than vice versa.
 
 Most non-UI development is easy enough to set up on Windows (see below), if you don't mind hard-coding a couple of edits to your copy of Anki.
 
