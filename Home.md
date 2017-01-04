@@ -8,8 +8,7 @@ only been tested with LIFT input files, but it is a generic solution that could 
 formats too.)
 
 Assumption: you want to do your editing elsewhere and simply pull the latest data into Anki; or, you
-will be importing your data one time and editing only in Anki after that. (But it may not be worth
-putting the effort into a sync configuration just to use it as a one-time import.)
+will be importing your data one time and editing only in Anki after that.
 
 ### Video
 
