@@ -1,6 +1,6 @@
 Welcome to the FlashGrab wiki. This repository is for development of the addon and its sample deck. 
 
-FlashGrab 0.8.7: an Anki addon for pulling flashcard data (one-way sync) from XML. Optimized for LIFT XML (from WeSay or FLEx).
+FlashGrab: an Anki addon for pulling flashcard data (one-way sync) from XML. Optimized for LIFT XML (from WeSay or FLEx).
 
 Do you have data that you would like to drill yourself on in a flashcard program? Is that data available
 as an XML file? If so, you may be able to use Anki and this addon to pull your data in. (This tool has
